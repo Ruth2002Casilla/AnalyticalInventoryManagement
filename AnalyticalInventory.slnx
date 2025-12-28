@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AnalyticalInventory.Client/AnalyticalInventory.Client.csproj" />
+  <Project Path="AnalyticalInventory.Server/AnalyticalInventory.Server.csproj" />
+</Solution>
